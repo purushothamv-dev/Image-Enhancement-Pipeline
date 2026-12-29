@@ -1,6 +1,6 @@
 """Batch enhancement, reports and the demo data generator."""
 
-from pathlib import Path
+from pathlib import Path     
 
 import cv2
 import numpy as np
