@@ -1,4 +1,4 @@
-"""Quality measures: no-reference image statistics and full-reference PSNR and SSIM."""
+"""Quality measures: no-reference image statistics and full-reference PSNR and   SSIM."""
 
 import cv2
 import numpy as np
