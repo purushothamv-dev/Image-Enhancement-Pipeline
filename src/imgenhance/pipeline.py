@@ -1,4 +1,4 @@
-"""The enhancement steps. Images are BGR uint8 arrays, as OpenCV loads them."""
+"""The enhancement steps. Images are BGR uint8 arrays,   as OpenCV loads them."""
 
 import cv2
 import numpy as np
