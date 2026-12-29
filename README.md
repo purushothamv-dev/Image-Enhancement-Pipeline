@@ -4,7 +4,7 @@ A classical image enhancement pipeline. It corrects colour, reduces noise, impro
 
 ## Pipeline
 
-Steps run in this order. Each one can be changed or turned off in `EnhanceConfig`.
+Steps run in this order. Each one can be changed or turned off in `EnhanceConfig`        .
 
 1. **Gray-world white balance** removes colour casts. Off by default.
 2. **Non-local means denoising** removes noise while keeping edges. On, strength 12.
