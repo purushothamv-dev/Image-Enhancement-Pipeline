@@ -1,4 +1,4 @@
-"""Make clean test scenes and degrade them, so enhancement can be scored against a known reference."""
+"""Make clean test scenes and degrade them, so enhancement can be scored against   a known reference."""
 
 import cv2
 import numpy as np
