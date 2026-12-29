@@ -1,5 +1,5 @@
 """Command-line interface: imgenhance {demo,enhance}."""
-
+  
 import argparse
 import json
 import sys
