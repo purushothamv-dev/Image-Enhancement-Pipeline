@@ -1,4 +1,4 @@
-"""Enhancement settings."""
+"""Enhancement    settings."""
 
 from dataclasses import dataclass
 
